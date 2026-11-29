@@ -142,4 +142,4 @@ Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load
 
 ## RESULT
 
-Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
+Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus
